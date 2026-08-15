@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avaliação — Lógica de Programação: DOM, console e funções</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       ATENÇÃO, ALUNO:
+       Este arquivo (index.html) NÃO deve ser modificado.
+       Você só vai editar o arquivo script.js.
+       Use este HTML como MAPA: cada bloco da página mostra a qual
+       tarefa ele pertence e quais são o id e a class dele.
+       ============================================================ -->
+
+  <header class="topo">
+    <div class="topo-conteudo">
+      <div>
+        <h1 id="titulo-principal">Painel de Avaliação</h1>
+        <p class="subtitulo">
+          Lógica de Programação · <strong>DOM</strong>, <strong>console</strong> e <strong>funções</strong>
+        </p>
+      </div>
+
+      <ol class="passos">
+        <li><span class="passo-num">1</span> Abra o arquivo <code>script.js</code></li>
+        <li><span class="passo-num">2</span> Escreva sua resposta abaixo de cada <code>// SUA RESPOSTA</code></li>
+        <li><span class="passo-num">3</span> Salve e aperte <kbd>F5</kbd> aqui</li>
+      </ol>
+    </div>
+  </header>
+
+  <main class="grade">
+
+    <!-- ========== COLUNA ESQUERDA: onde as tarefas acontecem ========== -->
+    <section class="area-trabalho">
+
+      <div class="bloco" id="bloco-titulo">
+        <div class="bloco-cabecalho">
+          <span class="tag-tarefa">Tarefa 2</span>
+          <span class="etiqueta">o &lt;h1&gt; lá em cima tem id="titulo-principal"</span>
+          <span class="status-bloco" data-status="2"></span>
+        </div>
+        <p class="bloco-explica">
+          O título da página é um elemento como qualquer outro: dá para
+          <strong>ler</strong> o texto dele pelo JavaScript.
+        </p>
+      </div>
+
+      <div class="bloco" id="bloco-mensagem">
+        <div class="bloco-cabecalho">
+          <span class="tag-tarefa">Tarefa 3</span>
+          <span class="etiqueta">id="mensagem"</span>
+          <span class="status-bloco" data-status="3"></span>
+        </div>
+        <p id="mensagem">Aguardando o script...</p>
+      </div>
+
+      <div class="bloco" id="bloco-cartoes">
+        <div class="bloco-cabecalho">
+          <span class="tag-tarefa">Tarefa 4</span>
+          <span class="etiqueta">class="cartao" — são 3 elementos</span>
+          <span class="status-bloco" data-status="4"></span>
+        </div>
+        <div class="cartoes">
+          <div class="cartao">
+            <h3>Cartão A</h3>
+            <p>Tenho a classe <code>cartao</code>.</p>
+          </div>
+          <div class="cartao">
+            <h3>Cartão B</h3>
+            <p>Tenho a classe <code>cartao</code>.</p>
+          </div>
+          <div class="cartao">
+            <h3>Cartão C</h3>
+            <p>Tenho a classe <code>cartao</code>.</p>
+          </div>
+        </div>
+        <p class="bloco-explica">
+          Quando a tarefa 4 estiver certa, os três cartões ficam
+          <strong>amarelos</strong>.
+        </p>
+      </div>
+
+      <div class="bloco" id="bloco-soma">
+        <div class="bloco-cabecalho">
+          <span class="tag-tarefa">Tarefas 5 e 6</span>
+          <span class="etiqueta">id="resultado-soma"</span>
+          <span class="status-bloco" data-status="6"></span>
+        </div>
+        <p class="linha-soma">7 + 5 = <span id="resultado-soma">?</span></p>
+        <p class="bloco-explica">
+          O <code>?</code> deve virar <strong>12</strong> — mas o número precisa
+          vir da sua função <code>somar</code>, não digitado à mão.
+        </p>
+      </div>
+
+      <div class="bloco" id="bloco-saudacao">
+        <div class="bloco-cabecalho">
+          <span class="tag-tarefa">Tarefa 7</span>
+          <span class="etiqueta">id="campo-nome" · id="btn-acao" · id="saida-saudacao"</span>
+          <span class="status-bloco" data-status="7"></span>
+        </div>
+        <div class="linha-form">
+          <input id="campo-nome" type="text" placeholder="Digite um nome e clique no botão">
+          <button id="btn-acao" type="button">Gerar saudação</button>
+        </div>
+        <p id="saida-saudacao">—</p>
+        <p class="bloco-explica">
+          Aqui o JavaScript só age <strong>quando o botão é clicado</strong>.
+        </p>
+      </div>
+
+      <div class="bloco" id="bloco-lista">
+        <div class="bloco-cabecalho">
+          <span class="tag-tarefa">Tarefa 8</span>
+          <span class="etiqueta">id="lista" com 4 itens de class="item"</span>
+          <span class="status-bloco" data-status="8"></span>
+        </div>
+        <ul id="lista">
+          <li class="item">Variavel</li>
+          <li class="item">Condicional</li>
+          <li class="item">Laco</li>
+          <li class="item">Funcao</li>
+        </ul>
+      </div>
+
+      <!-- espelho do console, para o aluno não depender do F12 -->
+      <div class="bloco bloco-console" id="bloco-console">
+        <div class="bloco-cabecalho">
+          <span class="tag-tarefa">Tarefa 1</span>
+          <span class="etiqueta">espelho do console</span>
+          <span class="status-bloco" data-status="1"></span>
+        </div>
+        <p class="bloco-explica">
+          Tudo o que o seu <code>console.log()</code> imprimir aparece aqui
+          <em>e</em> no console do navegador (<kbd>F12</kbd>). As tarefas
+          <strong>2, 4 e 8</strong> também são conferidas por este espelho.
+        </p>
+        <div id="saida-console" class="saida-console">
+          <p class="console-vazio">Nenhuma mensagem impressa ainda.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ========== COLUNA DIREITA: correção automática ========== -->
+    <aside class="painel">
+      <div class="painel-topo">
+        <h2 class="titulo-secao">Correção automática</h2>
+
+        <label class="rotulo-aluno" for="nome-aluno">
+          Nome do aluno <em>(identificação — não faz parte das tarefas)</em>
+        </label>
+        <input id="nome-aluno" type="text" placeholder="Escreva seu nome aqui">
+
+        <div class="nota">
+          <span class="nota-rotulo">Nota</span>
+          <span id="nota-valor">0,0</span>
+          <span class="nota-escala">/ 10</span>
+        </div>
+
+        <div class="placar">
+          <span id="placar-numero">0 de 8 tarefas</span>
+          <div class="barra"><div id="barra-preenchida"></div></div>
+        </div>
+
+        <button id="btn-verificar" type="button" class="btn-verificar">
+          Verificar novamente
+        </button>
+
+        <p id="aviso-erro" class="aviso-erro" hidden></p>
+
+        <p class="aviso">
+          Clique em uma tarefa da lista para ver <strong>onde</strong> ela
+          acontece na página. Depois de editar o <code>script.js</code>, salve e
+          aperte <kbd>F5</kbd>.
+        </p>
+      </div>
+
+      <ol id="painel-resultados" class="resultados"></ol>
+    </aside>
+
+    <!-- ========== FAIXA INFERIOR: cola de sintaxe ========== -->
+    <section class="cola" id="cola">
+      <details open>
+        <summary>Cola de sintaxe — os 6 comandos que resolvem toda a prova</summary>
+        <div class="cola-grade">
+          <div class="cola-item">
+            <h4>Achar UM elemento pelo id</h4>
+            <pre><code>var caixa = document.getElementById("id-do-elemento");</code></pre>
+          </div>
+          <div class="cola-item">
+            <h4>Achar VÁRIOS elementos pela classe</h4>
+            <pre><code>var itens = document.querySelectorAll(".nome-da-classe");
+console.log(itens.length); // quantos achou</code></pre>
+          </div>
+          <div class="cola-item">
+            <h4>Ler e escrever o texto</h4>
+            <pre><code>console.log(caixa.textContent); // ler
+caixa.textContent = "novo texto"; // escrever</code></pre>
+          </div>
+          <div class="cola-item">
+            <h4>Repetir para cada elemento</h4>
+            <pre><code>for (var i = 0; i &lt; itens.length; i++) {
+  console.log(itens[i].textContent);
+}</code></pre>
+          </div>
+          <div class="cola-item">
+            <h4>Criar uma função que devolve valor</h4>
+            <pre><code>function dobro(numero) {
+  return numero * 2;
+}
+console.log(dobro(4)); // 8</code></pre>
+          </div>
+          <div class="cola-item">
+            <h4>Reagir a um clique</h4>
+            <pre><code>botao.addEventListener("click", function () {
+  // roda só quando clicarem
+});</code></pre>
+          </div>
+        </div>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    Dica: erro em uma linha derruba tudo o que vem depois dela. Se várias
+    tarefas falharem de uma vez, olhe a primeira mensagem vermelha do console.
+  </footer>
+
+  <!-- validador.js precisa vir ANTES do script.js: ele espelha o console.log -->
+  <script src="validador.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

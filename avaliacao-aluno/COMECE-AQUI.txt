@@ -1,0 +1,44 @@
+====================================================================
+AVALIACAO DE LOGICA DE PROGRAMACAO — DOM, CONSOLE E FUNCOES
+Leia este arquivo antes de comecar. Leva 2 minutos.
+====================================================================
+
+O QUE TEM NESTA PASTA
+  index.html    -> a pagina da avaliacao. NAO EDITE. Abra com duplo clique.
+  style.css     -> o visual da pagina. NAO EDITE.
+  validador.js  -> o corretor automatico. NAO EDITE.
+  script.js     -> O UNICO ARQUIVO QUE VOCE VAI EDITAR.
+
+COMO FAZER
+  1. Descompacte a pasta inteira (nao trabalhe de dentro do .zip).
+  2. Abra o index.html com duplo clique (Chrome ou Edge).
+  3. Abra o script.js em um editor de codigo (VS Code, Bloco de Notas...).
+  4. Leia o enunciado de cada tarefa e escreva sua resposta logo abaixo
+     do comentario "// SUA RESPOSTA".
+  5. Salve com Ctrl+S e volte ao navegador. Aperte F5.
+  6. O painel da direita corrige sozinho e mostra sua nota de 0 a 10.
+  7. Repita ate as 8 tarefas ficarem verdes.
+
+REGRAS
+  - Editar qualquer arquivo que nao seja o script.js invalida a avaliacao.
+  - Escreva o codigo solto no arquivo. Nao coloque tudo dentro de
+    document.addEventListener("DOMContentLoaded", ...) — suas funcoes
+    ficariam escondidas e o corretor nao conseguiria encontra-las.
+  - Escreva seu nome no campo do painel antes de tirar o print.
+
+SE TRAVAR
+  - Clique na tarefa dentro do painel: a pagina rola e pisca o lugar exato
+    onde ela acontece.
+  - Leia a linha de diagnostico embaixo do titulo da tarefa: o corretor diz
+    o que encontrou (ex.: "somar(2, 3) devolveu undefined").
+  - Abra a "Cola de sintaxe" no fim da pagina: estao la os 6 comandos que
+    resolvem toda a prova.
+  - Faixa vermelha no painel = uma linha do seu codigo quebrou e tudo
+    abaixo dela parou de rodar. Aperte F12 e leia a primeira linha vermelha.
+
+VALOR
+  8 tarefas x 1,25 ponto = 10,0
+
+ENTREGA
+  Veja as instrucoes do trabalho no Teams.
+====================================================================
